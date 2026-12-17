@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="dilmurod"/>
+        <attribute name="authors" value="Victus"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 04:07:03 AM"/>
+        <attribute name="created" value="VmljdHVzO0RFU0tUT1AtSlUxTVJPRzsyMDI2LTEyLTEwOzAzOjU3OjI2IEFNOzMwMDQ="/>
+        <attribute name="edited" value="VmljdHVzO0RFU0tUT1AtSlUxTVJPRzsyMDI2LTEyLTEwOzA0OjA3OjAzIEFNOzE7MzEwMw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <if expression="a&gt;11 and a&gt;23">
+                <then>
+                    <output expression="&quot;Xa&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Yoq&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
