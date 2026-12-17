@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="10wonazarovv"/>
+        <attribute name="authors" value="Victus"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 03:57:23 AM"/>
+        <attribute name="created" value="VmljdHVzO0RFU0tUT1AtSlUxTVJPRzsyMDI2LTEyLTEwOzAzOjU0OjM0IEFNOzMwMDA="/>
+        <attribute name="edited" value="VmljdHVzO0RFU0tUT1AtSlUxTVJPRzsyMDI2LTEyLTEwOzAzOjU3OjIzIEFNOzE7MzEwOQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <if expression="a % 2 = 0">
+                <then>
+                    <output expression="&quot;Juft&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Toq&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
