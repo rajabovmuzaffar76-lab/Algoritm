@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="22.08.2012 dilmurod"/>
+        <attribute name="authors" value="Victus"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 04:09:54 AM"/>
+        <attribute name="created" value="VmljdHVzO0RFU0tUT1AtSlUxTVJPRzsyMDI2LTEyLTE3OzA0OjA4OjI3IEFNOzMwMDk="/>
+        <attribute name="edited" value="VmljdHVzO0RFU0tUT1AtSlUxTVJPRzsyMDI2LTEyLTE3OzA0OjA5OjU0IEFNOzE7MzExOA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <if expression="a&lt;15 or a&gt;59">
+                <then>
+                    <output expression="&quot;XA&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Yoq&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
