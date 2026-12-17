@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ddddddd"/>
+        <attribute name="authors" value="Victus"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 03:59:35 AM"/>
+        <attribute name="created" value="VmljdHVzO0RFU0tUT1AtSlUxTVJPRzsyMDI2LTEyLTE3OzAzOjU3OjI5IEFNOzMwMTQ="/>
+        <attribute name="edited" value="VmljdHVzO0RFU0tUT1AtSlUxTVJPRzsyMDI2LTEyLTE3OzAzOjU5OjM1IEFNOzE7MzEyMQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <output expression="(a+b+c)/3" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
